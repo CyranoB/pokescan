@@ -34,6 +34,19 @@ const config = {
           light: "#88857F",
           border: "#2E4666",
         },
+        // PokéScan brand tokens
+        "pokemon-red": "#E3350D",
+        "pokemon-yellow": "#FFCB05",
+        "pokemon-blue": "#3B4CCA",
+        "pokemon-bg": "#F5F5F5",
+        "pokemon-surface": "#FFFFFF",
+        "pokemon-ad": "#E0E0E0",
+        "pokemon-text": "#1A1A1A",
+        "pokemon-muted": "#6B6B6B",
+        "rarity-common": "#9E9E9E",
+        "rarity-uncommon": "#4CAF50",
+        "rarity-rare": "#3B4CCA",
+        "rarity-ultra": "#FFD700",
       },
       keyframes: {
         "accordion-down": {
