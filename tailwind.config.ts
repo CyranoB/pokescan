@@ -8,12 +8,24 @@ const config = {
   theme: {
     extend: {
       colors: {
-        primary: "#006FEE",
+        primary: "#E3350D",
+        accent: "#FFCB05",
+        secondary: "#3B4CCA",
+        "nav-bg": "#1A1F3C",
+        background: "#F5F5F7",
+        surface: "#FFFFFF",
+        "text-primary": "#1A1F3C",
+        "text-muted": "#6B7280",
+        "ad-placeholder": "#E0E0E0",
+        rarity: {
+          common: "#9E9E9E",
+          uncommon: "#4CAF50",
+          rare: "#3B4CCA",
+          "ultra-rare": "#F9A825",
+        },
+        // Legacy colors preserved for existing components
         black1: "#0F1117",
-        secondary: "#D6D6DE",
-        success: "#1AAB12",
         error: "#EA2222",
-        accent: "#1364FF",
         warm: {
           50: "#FFFBF5",
           100: "#FFF5E8",
@@ -29,11 +41,22 @@ const config = {
         "error-bg": "#FDE9E9",
         "error-dark": "#873135",
         muted: {
-          DEFAULT: "#5C5A56",
+          DEFAULT: "#6B7280",
           dark: "#A3A09B",
           light: "#88857F",
           border: "#2E4666",
         },
+      },
+      fontFamily: {
+        sans: ["Nunito", "sans-serif"],
+        nunito: ["Nunito", "sans-serif"],
+      },
+      borderRadius: {
+        card: "12px",
+      },
+      boxShadow: {
+        card: "0 2px 8px rgba(0,0,0,0.10)",
+        nav: "0 -2px 12px rgba(0,0,0,0.15)",
       },
       keyframes: {
         "accordion-down": {

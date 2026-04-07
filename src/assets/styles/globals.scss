@@ -1,62 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --pokescan-primary: #E3350D;
+  --pokescan-accent: #FFCB05;
+  --pokescan-secondary: #3B4CCA;
+  --pokescan-nav-bg: #1A1F3C;
+  --pokescan-background: #F5F5F7;
+  --pokescan-surface: #FFFFFF;
+  --pokescan-text-primary: #1A1F3C;
+  --pokescan-text-muted: #6B7280;
+  --pokescan-ad: #E0E0E0;
+  --pokescan-rarity-common: #9E9E9E;
+  --pokescan-rarity-uncommon: #4CAF50;
+  --pokescan-rarity-rare: #3B4CCA;
+  --pokescan-rarity-ultra: #F9A825;
+  --pokescan-shadow-card: 0 2px 8px rgba(0,0,0,0.10);
+  --pokescan-shadow-nav: 0 -2px 12px rgba(0,0,0,0.15);
+  --pokescan-radius-card: 12px;
+  --pokescan-transition: 200ms ease-out;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #F5F5F7;
+  color: #1A1F3C;
+}
+
 ::-webkit-scrollbar {
-	width: 0px;
+  width: 0px;
 }
 
 .dark {
-	background: rgb(12 15 24 / var(--tw-bg-opacity, 1))
+  background: rgb(12 15 24 / var(--tw-bg-opacity, 1))
 }
 
 .blocks-class a {
-	color: #0000ee !important;
-	text-decoration: underline;
+  color: #0000ee !important;
+  text-decoration: underline;
 }
 
 .blocks-class a:hover {
-	color: darkblue !important;
+  color: darkblue !important;
 }
 
 .video-class iframe {
-	max-width: 1050px;
-	width: 100%;
-	height: 550px;
-	border-radius: 16px;
-	margin: 0 auto;
+  max-width: 1050px;
+  width: 100%;
+  height: 550px;
+  border-radius: 16px;
+  margin: 0 auto;
 }
 
 @media (max-width: 1023px) {
-	.video-class iframe {
-		height: 450px;
-		max-width: 100%;
-	}
+  .video-class iframe {
+    height: 450px;
+    max-width: 100%;
+  }
 }
 
 @media (max-width: 767px) {
-	.video-class iframe {
-		height: 400px;
-		max-width: 100%;
-	}
+  .video-class iframe {
+    height: 400px;
+    max-width: 100%;
+  }
 }
 
 @media (max-width: 600px) {
-	.video-class iframe {
-		height: 330px;
-		max-width: 100%;
-	}
+  .video-class iframe {
+    height: 330px;
+    max-width: 100%;
+  }
 }
 
 #theme-toggle:checked {
-	background-color: #2D3348;
+  background-color: #2D3348;
 }
 
 #theme-toggle:checked ~ span:last-child {
-	--tw-translate-x: 1.75rem;
+  --tw-translate-x: 1.75rem;
 }
 
 .close-div button {
-	color: #fff;
-	display: none;
+  color: #fff;
+  display: none;
 }
